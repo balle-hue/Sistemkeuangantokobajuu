@@ -124,7 +124,7 @@ $laba_bersih = $pemasukan - $pengeluaran;
     
     <div class="footer">
         <p class="fw-bold mb-0">Dicetak pada: <?= date('d-m-Y H:i') ?></p>
-        <p class="text-muted mb-0">© <?= date('Y') ?> Toko Baju</p>
+        <p class="text-muted mb-0">© <?= date('Y') ?> FashionMe</p>
     </div>
 
     
